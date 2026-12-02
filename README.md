@@ -1,4 +1,4 @@
-# Malawi: case law (private)
+# Malawi: case law
 
 Judgments of the courts of Malawi as the Judiciary of Malawi publishes them (<https://www.judiciary.mw/judgements>), one Markdown file per decision under `<court>/<year>/`, one commit per decision dated noon Africa/Blantyre on the day it was delivered.
 
